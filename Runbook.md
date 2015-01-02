@@ -7,6 +7,7 @@ Installation
 * Datenbank anlegen: 
 * Abhängigkeiten installieren: ./composer installer
 * Datenbankschema anlegen: ./app/console doctrine:schema:create
+* (optional) durch robots.txt den Zugriff für die Suchmaschinen sperren
 * Fixtures importieren: **todo**
 
 Fertig.
