@@ -10,5 +10,7 @@ Installation
 * (optional) durch robots.txt den Zugriff für die Suchmaschinen sperren
 * Fixtures importieren: **todo**
 * Cache und Log-Verzeichnis schreibbar machen: chmod -R 777 app/logs/ & chmod -R 777 app/cache/
+* statische Inhalte generieren ./app/console assetic:dump
+
 
 Fertig.
