@@ -5,7 +5,7 @@ Installation
 * branch auswählen: git checkout develop
 * composer installieren: curl -sS https://getcomposer.org/installer | php
 * Datenbank anlegen: 
-* Abhängigkeiten installieren: ./composer installer
+* Abhängigkeiten installieren: ./composer.phar installer
 * Datenbankschema anlegen: ./app/console doctrine:schema:create
 * (optional) durch robots.txt den Zugriff für die Suchmaschinen sperren
 * Fixtures importieren: **todo** (DB und Bilder)
